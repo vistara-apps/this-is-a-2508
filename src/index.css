@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --colors-primary: hsl(263, 70%, 55%);
+  --colors-accent: hsl(13, 80%, 50%);
+  --colors-bg: hsl(220, 20%, 98%);
+  --colors-surface: hsl(0, 0%, 100%);
+  --colors-text-primary: hsl(220, 20%, 10%);
+  --colors-text-secondary: hsl(220, 20%, 40%);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--colors-bg);
+  color: var(--colors-text-primary);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
